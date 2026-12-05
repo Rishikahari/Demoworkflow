@@ -8,4 +8,4 @@ jobs:
 
     steps:
       - name: Print Message
-        run: echo "Hello from VS Code"
+        run: echo "Hello from pull Code"
