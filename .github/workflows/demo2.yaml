@@ -1,0 +1,11 @@
+name: Demo Two Workflow
+
+on: push
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Message
+        run: echo "Hello from VS Code"
