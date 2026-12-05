@@ -1,6 +1,6 @@
 name: Demo Two Workflow
 
-on: push
+on: pull_request
 
 jobs:
   demo:
