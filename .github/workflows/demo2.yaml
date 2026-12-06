@@ -1,11 +1,12 @@
 name: Demo Two Workflow
 
-on: pull_request
+on: push
 
 jobs:
-  demo:
+  demo-job:
+    if: ${{ github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
 
     steps:
       - name: Print Message
-        run: echo "Hello from pull request by mukti Code"
+        run: echo "Hello from main branch"
